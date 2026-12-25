@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.0",
+  "voice": {
+    "provider": "elevenlabs",
+    "profile": "development",
+    "development": { "voiceId": null },
+    "production": { "voiceId": "REPLACE_WITH_YOUR_VOICE_ID", "approved": false }
+  },
+  "billing": { "llmApiRoutes": false, "voiceAllowance": null, "musicPurchaseAllowance": 0 },
+  "privacy": { "externalAnalysisEnabled": false }
+}

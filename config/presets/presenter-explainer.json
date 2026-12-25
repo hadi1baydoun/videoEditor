@@ -1,0 +1,24 @@
+{
+ "id": "presenter-explainer",
+ "label": "Presenter explainer",
+ "idea": "A friendly presenter explains the product in a few short lines, screens in between.",
+ "family": "KEYNOTE_COUNTDOWN",
+ "prompt": {
+  "camera": "medium shot at eye level, gentle push",
+  "lens": "50mm",
+  "light": "soft key with a warm rim, clean background",
+  "motion": "calm, conversational",
+  "grade": "clean natural skin tones"
+ },
+ "models": {
+  "video": "GOOD",
+  "image": "GOOD"
+ },
+ "grammar": {
+  "shotSeconds": 2.6,
+  "cuts": "cut between presenter and screens",
+  "pace": "steady",
+  "aiShots": "one presenter clip (owner or stock avatar)"
+ },
+ "presenter": true
+}

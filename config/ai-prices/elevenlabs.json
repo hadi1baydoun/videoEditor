@@ -1,0 +1,2 @@
+{"adapter": "elevenlabs", "currency": "USD", "rows": [
+ {"model": "voices", "resolution": "*", "unit": "PER_1K_CHARS", "usd": 0.1, "source": "ElevenLabs API pricing varies by plan — estimate, edit in Settings (https://elevenlabs.io/pricing/api) read 2026-10-16", "updated": "2026-10-16"}]}

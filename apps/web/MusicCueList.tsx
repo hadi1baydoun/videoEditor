@@ -1,0 +1,4 @@
+type Cue={id:string;musicCandidateId:string;outputStartUs:number;outputEndUs:number;sourceOffsetUs:number;gainDb:number;fadeInUs:number;fadeOutUs:number};
+const s=(us:number)=>(us/1e6).toFixed(2);
+/** Sectional music: each cue's track and output time range. Titles are local labels; unknown ids show the opaque track id. */
+export default function MusicCueList({cues,titles}:{cues?:Cue[];titles?:Record<string,string>}){if(!cues?.length)return null;return <ol aria-label="Music cues">{[...cues].sort((a,b)=>a.outputStartUs-b.outputStartUs).map(cue=><li key={cue.id}><strong>{s(cue.outputStartUs)}–{s(cue.outputEndUs)} s</strong> · {titles?.[cue.musicCandidateId]??cue.musicCandidateId} <span className="field-hint">from {s(cue.sourceOffsetUs)} s · {cue.gainDb} dB · fades {s(cue.fadeInUs)}/{s(cue.fadeOutUs)} s</span></li>)}</ol>;}

@@ -1,0 +1,24 @@
+{
+ "id": "kinetic-type",
+ "label": "Kinetic type",
+ "idea": "Words lead: the copy moves on every beat and screens answer each line.",
+ "family": "KINETIC_TYPE",
+ "prompt": {
+  "camera": "graphic static frames, snap zooms",
+  "lens": "flat graphic framing",
+  "light": "clean flat light, bold colour fields",
+  "motion": "snappy, rhythmic",
+  "grade": "bold flat colour, high contrast"
+ },
+ "models": {
+  "video": "BASIC",
+  "image": "BASIC"
+ },
+ "grammar": {
+  "shotSeconds": 1.6,
+  "cuts": "type-driven cuts on every word",
+  "pace": "fast",
+  "aiShots": "abstract textures only"
+ },
+ "presenter": false
+}

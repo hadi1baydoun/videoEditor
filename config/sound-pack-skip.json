@@ -1,0 +1,657 @@
+{
+ "about": "Tracks already checked and not suitable for films. The sound downloader skips them, so setup is faster.",
+ "rejected": {
+  "incompetech:USUAN2500002": {
+   "label": "epic: Sauropod Spotting (incompetech.com)",
+   "reason": "flat: the energy rises only 4.0 dB (needs 8)"
+  },
+  "incompetech:USUAN2300006": {
+   "label": "epic: Brain Dance (incompetech.com)",
+   "reason": "flat: the energy rises only 3.5 dB (needs 8)"
+  },
+  "incompetech:USUAN2200001": {
+   "label": "epic: Journey To Ascend (incompetech.com)",
+   "reason": "flat: the energy rises only 1.7 dB (needs 8)"
+  },
+  "incompetech:USUAN2100009": {
+   "label": "epic: Burn The World Waltz (incompetech.com)",
+   "reason": "flat: the energy rises only 2.8 dB (needs 8)"
+  },
+  "incompetech:USUAN2100000": {
+   "label": "epic: Big Drumming (incompetech.com)",
+   "reason": "flat: the energy rises only 4.5 dB (needs 8)"
+  },
+  "incompetech:USUAN2000002": {
+   "label": "epic: Trouble with Tribals (incompetech.com)",
+   "reason": "flat: the energy rises only 1.6 dB (needs 8)"
+  },
+  "incompetech:USUAN1900052": {
+   "label": "epic: Strength of the Titans (incompetech.com)",
+   "reason": "flat: the energy rises only 3.3 dB (needs 8)"
+  },
+  "incompetech:USUAN1900003": {
+   "label": "epic: Magistar (incompetech.com)",
+   "reason": "vocals in its tags"
+  },
+  "incompetech:USUAN1800007": {
+   "label": "epic: Loopster (incompetech.com)",
+   "reason": "flat: the energy rises only 2.9 dB (needs 8)"
+  },
+  "incompetech:USUAN1800006": {
+   "label": "epic: Fantasia Fantasia (incompetech.com)",
+   "reason": "flat: the energy rises only 2.0 dB (needs 8)"
+  },
+  "incompetech:USUAN1700085": {
+   "label": "epic: I Can Feel it Coming (incompetech.com)",
+   "reason": "flat: the energy rises only 5.6 dB (needs 8)"
+  },
+  "incompetech:USUAN1700084": {
+   "label": "epic: Hot Pursuit (incompetech.com)",
+   "reason": "flat: the energy rises only 3.7 dB (needs 8)"
+  },
+  "incompetech:USUAN1700079": {
+   "label": "epic: Jet Fueled Vixen (incompetech.com)",
+   "reason": "flat: the energy rises only 3.5 dB (needs 8)"
+  },
+  "incompetech:USUAN2300011": {
+   "label": "motivational-tech: Mesmerizing Galaxy (incompetech.com)",
+   "reason": "flat: the energy rises only 0.5 dB (needs 5)"
+  },
+  "incompetech:USUAN2300009": {
+   "label": "motivational-tech: Galactic Rap (incompetech.com)",
+   "reason": "flat: the energy rises only 2.8 dB (needs 5)"
+  },
+  "incompetech:USUAN2300008": {
+   "label": "motivational-tech: Equatorial Complex (incompetech.com)",
+   "reason": "length 240 s (60-240 s)"
+  },
+  "incompetech:USUAN2300007": {
+   "label": "motivational-tech: Cloud Dancer (incompetech.com)",
+   "reason": "flat: the energy rises only 2.2 dB (needs 5)"
+  },
+  "incompetech:USUAN2100004": {
+   "label": "motivational-tech: Pleasant Porridge (incompetech.com)",
+   "reason": "flat: the energy rises only 3.1 dB (needs 5)"
+  },
+  "incompetech:USUAN2000025": {
+   "label": "motivational-tech: Voxel Revolution (incompetech.com)",
+   "reason": "flat: the energy rises only 3.3 dB (needs 5)"
+  },
+  "incompetech:USUAN2000024": {
+   "label": "motivational-tech: Newer Wave (incompetech.com)",
+   "reason": "flat: the energy rises only 3.2 dB (needs 5)"
+  },
+  "incompetech:USUAN2000023": {
+   "label": "motivational-tech: Neon Laser Horizon (incompetech.com)",
+   "reason": "flat: the energy rises only 3.5 dB (needs 5)"
+  },
+  "incompetech:USUAN2000021": {
+   "label": "motivational-tech: Bleeping Demo (incompetech.com)",
+   "reason": "flat: the energy rises only 3.7 dB (needs 5)"
+  },
+  "incompetech:USUAN2000020": {
+   "label": "motivational-tech: Aerosol of my Love (incompetech.com)",
+   "reason": "flat: the energy rises only 4.9 dB (needs 5)"
+  },
+  "incompetech:USUAN2000017": {
+   "label": "motivational-tech: Canon In D For 8 Bit Synths (incompetech.com)",
+   "reason": "flat: the energy rises only 0.8 dB (needs 5)"
+  },
+  "incompetech:USUAN2000019": {
+   "label": "motivational-tech: On Hold for You (incompetech.com)",
+   "reason": "flat: the energy rises only 4.5 dB (needs 5)"
+  },
+  "incompetech:USUAN1900056": {
+   "label": "motivational-tech: Night in Venice (incompetech.com)",
+   "reason": "flat: the energy rises only 3.7 dB (needs 5)"
+  },
+  "incompetech:USUAN1900055": {
+   "label": "motivational-tech: Blippy Trance (incompetech.com)",
+   "reason": "flat: the energy rises only 2.8 dB (needs 5)"
+  },
+  "incompetech:USUAN1900046": {
+   "label": "motivational-tech: Screen Saver (incompetech.com)",
+   "reason": "flat: the energy rises only 5.0 dB (needs 5)"
+  },
+  "incompetech:USUAN1900007": {
+   "label": "motivational-tech: Past Sadness (incompetech.com)",
+   "reason": "flat: the energy rises only 2.2 dB (needs 5)"
+  },
+  "incompetech:USUAN1900000": {
+   "label": "motivational-tech: Envision (incompetech.com)",
+   "reason": "flat: the energy rises only 2.0 dB (needs 5)"
+  },
+  "incompetech:USUAN2300003": {
+   "label": "calm-corporate: Morning (incompetech.com)",
+   "reason": "flat: the energy rises only 3.8 dB (needs 5)"
+  },
+  "incompetech:USUAN2300002": {
+   "label": "calm-corporate: Evening (incompetech.com)",
+   "reason": "flat: the energy rises only 3.9 dB (needs 5)"
+  },
+  "incompetech:USUAN2100024": {
+   "label": "calm-corporate: Starting Out Waltz Vivace (incompetech.com)",
+   "reason": "flat: the energy rises only 2.3 dB (needs 5)"
+  },
+  "incompetech:USUAN2100027": {
+   "label": "calm-corporate: Grand Dark Waltz Trio Vivace (incompetech.com)",
+   "reason": "flat: the energy rises only 2.1 dB (needs 5)"
+  },
+  "incompetech:USUAN2100026": {
+   "label": "calm-corporate: Grand Dark Waltz Trio Allegro (incompetech.com)",
+   "reason": "flat: the energy rises only 2.2 dB (needs 5)"
+  },
+  "incompetech:USUAN2000022": {
+   "label": "calm-corporate: Ether Vox (incompetech.com)",
+   "reason": "vocals in its tags"
+  },
+  "incompetech:USUAN1800015": {
+   "label": "uplifting-electronic: Manor (incompetech.com)",
+   "reason": "flat: the energy rises only 4.3 dB (needs 5)"
+  },
+  "incompetech:USUAN1800014": {
+   "label": "uplifting-electronic: Cottages (incompetech.com)",
+   "reason": "flat: the energy rises only 3.8 dB (needs 5)"
+  },
+  "incompetech:USUAN1800013": {
+   "label": "uplifting-electronic: Derp Nugget (incompetech.com)",
+   "reason": "flat: the energy rises only 4.6 dB (needs 5)"
+  },
+  "openverse:7c97f89c-0481-4be7-ae43-f9005fd5ae8a": {
+   "label": "uplifting-electronic: Ultraviolet - Trance Dance Electronic (jamendo via Openverse)",
+   "reason": "length 338 s (60-240 s)"
+  },
+  "openverse:e335dfd2-e23a-4855-b6bd-89443b3c2760": {
+   "label": "uplifting-electronic: Taste It - Electronic Euro Rnb (jamendo via Openverse)",
+   "reason": "length 383 s (60-240 s)"
+  },
+  "incompetech:USUAN1900029": {
+   "label": "dark-cyber: Krampus Workshop",
+   "reason": "theme does not fit the mood (seasonal / novelty / period piece)"
+  },
+  "incompetech:USUAN1900028": {
+   "label": "dark-cyber: Holiday Weasel",
+   "reason": "theme does not fit the mood (seasonal / novelty / period piece)"
+  },
+  "incompetech:USUAN1900059": {
+   "label": "calm-corporate: The Entertainer",
+   "reason": "theme does not fit the mood (seasonal / novelty / period piece)"
+  },
+  "openverse:af28a695-f3bd-4bdd-aaec-072bf9c45a1a": {
+   "label": "whoosh: whoosh- fake punch/hit sound (freesound via Openverse)",
+   "reason": "length 51.57 s after trimming (0.1-4 s)"
+  },
+  "openverse:80a09daf-8841-4449-a87f-30b7063b4342": {
+   "label": "whoosh: Whoosh Swipe Fight Sounds Sword Air (freesound via Openverse)",
+   "reason": "length 117.44 s after trimming (0.1-4 s)"
+  },
+  "openverse:04ba58b4-45d9-4f74-aee3-ee104eeff32c": {
+   "label": "whoosh: Powerfull Whooshes 1.wav (freesound via Openverse)",
+   "reason": "length 30.87 s after trimming (0.1-4 s)"
+  },
+  "openverse:3103129c-62c7-4b8b-92f4-84ac11620637": {
+   "label": "whoosh: funky phase whoosh pass.2.wav (freesound via Openverse)",
+   "reason": "length 38.32 s after trimming (0.1-4 s)"
+  },
+  "openverse:2c2048fa-5ea0-4d49-aebb-d8fc93ded500": {
+   "label": "whoosh: Whoosh (freesound via Openverse)",
+   "reason": "length 37.77 s after trimming (0.1-4 s)"
+  },
+  "openverse:02164e7f-4b5f-4dc6-86d0-90ba1a78ba1e": {
+   "label": "whoosh: skyline traffic distant general throaty haze rooftop nice Marseille, France MS (also good for quick auto pass by whooshes).wav (freesound via Openverse)",
+   "reason": "length 110.44 s after trimming (0.1-4 s)"
+  },
+  "openverse:1a08b20a-e72c-43fc-b8bd-258a8801bde8": {
+   "label": "whoosh: Wind whooshing through vent (freesound via Openverse)",
+   "reason": "length 98.37 s after trimming (0.1-4 s)"
+  },
+  "openverse:6412f0ae-7836-4fb9-bdbd-916178865f07": {
+   "label": "whoosh: Whoosh, Swoosh, heavy (freesound via Openverse)",
+   "reason": "length 29.48 s after trimming (0.1-4 s)"
+  },
+  "openverse:3123a0b4-5580-48f3-8f8e-d7a59819cdef": {
+   "label": "whoosh: Train Passing By 184 with Horn, Bell, Engine, Whooshing, Track Noises, Outside Ambiance.mp3 (freesound via Openverse)",
+   "reason": "length 79.63 s after trimming (0.1-4 s)"
+  },
+  "openverse:78e64778-79c0-4bd8-83e3-6244c3f15b8d": {
+   "label": "whoosh: Train Passing By 173 with Bell, Horn, Track Screeching and Noises, Whooshing (White Noise).mp3 (freesound via Openverse)",
+   "reason": "length 64.11 s after trimming (0.1-4 s)"
+  },
+  "openverse:d4ae1ab2-321a-4646-8b83-24eeacc0997f": {
+   "label": "whoosh: R10-02-Urban Ambient Noise Whoosh and Hum.wav (freesound via Openverse)",
+   "reason": "length 62.76 s after trimming (0.1-4 s)"
+  },
+  "openverse:008b4f14-f087-4a28-aeed-e6d8608f5127": {
+   "label": "whoosh: Train Passing By 175 with Bell, Short Horn, Whooshing, Track Noises.mp3 (freesound via Openverse)",
+   "reason": "length 40.62 s after trimming (0.1-4 s)"
+  },
+  "openverse:93e97577-30be-4fb6-b609-ec18e2006853": {
+   "label": "whoosh: G13-41-Whooshing in Distance.wav (freesound via Openverse)",
+   "reason": "length 32.52 s after trimming (0.1-4 s)"
+  },
+  "openverse:3807dc99-a31f-4cb1-bed6-92e93e0978b5": {
+   "label": "whoosh: 230820 Driving, open window car passes, whooshes, R-07 (freesound via Openverse)",
+   "reason": "length 109.99 s after trimming (0.1-4 s)"
+  },
+  "openverse:0263d736-d450-4600-a75a-9b6009e1c03a": {
+   "label": "whoosh: Train Passing By 147 with Bell, Horn, Whooshing, Chugging.mp3 (freesound via Openverse)",
+   "reason": "length 57.18 s after trimming (0.1-4 s)"
+  },
+  "openverse:522b0a21-fc2c-4167-93d0-d3790a978da5": {
+   "label": "whoosh: Science fiction abstract.wav (freesound via Openverse)",
+   "reason": "length 101.21 s after trimming (0.1-4 s)"
+  },
+  "openverse:7d993e37-ff25-4561-a2c5-b87827437fc0": {
+   "label": "impact: Trailer Super Hits.wav (freesound via Openverse)",
+   "reason": "length 34.64 s after trimming (0.1-4 s)"
+  },
+  "openverse:a9df303f-5f7a-42aa-a311-85bc0530a3aa": {
+   "label": "impact: Two chef's knives sliding against each other.wav (freesound via Openverse)",
+   "reason": "length 56.61 s after trimming (0.1-4 s)"
+  },
+  "openverse:ddf9e7cb-d3a2-47fe-89a4-d3c16b535236": {
+   "label": "impact: Trailer Sub.wav (freesound via Openverse)",
+   "reason": "length 21.27 s after trimming (0.1-4 s)"
+  },
+  "openverse:5334fb0b-5e03-4a86-8789-7d5091fc39cd": {
+   "label": "impact: Impact Bass Drum Sound (freesound via Openverse)",
+   "reason": "length 32.77 s after trimming (0.1-4 s)"
+  },
+  "openverse:fa082300-5769-4a4b-aa6f-38267f506932": {
+   "label": "impact: Thunder_Strike_Video_Game.wav (freesound via Openverse)",
+   "reason": "length 30.66 s after trimming (0.1-4 s)"
+  },
+  "openverse:b03f59e4-64fd-43e8-affc-d25e54131895": {
+   "label": "impact: Science fiction texture.wav (freesound via Openverse)",
+   "reason": "length 39.22 s after trimming (0.1-4 s)"
+  },
+  "openverse:7fda7701-27f1-4cc6-863a-c320d6ee016a": {
+   "label": "impact: Science fiction drone.wav (freesound via Openverse)",
+   "reason": "length 65.64 s after trimming (0.1-4 s)"
+  },
+  "openverse:046ccc73-01bf-478a-9bf5-1b2d67657e1c": {
+   "label": "impact: Boney.wav (freesound via Openverse)",
+   "reason": "length 21.74 s after trimming (0.1-4 s)"
+  },
+  "openverse:cda36368-d758-4fe0-809e-bc60d6f19469": {
+   "label": "impact: fx_impact_leveled.wav (freesound via Openverse)",
+   "reason": "length 41.16 s after trimming (0.1-4 s)"
+  },
+  "openverse:4feb6913-5fd6-4ec9-8c6b-79b66c00c71f": {
+   "label": "impact: Boat Violently Beaching onto Shore - NO reverb.wav (freesound via Openverse)",
+   "reason": "length 29.47 s after trimming (0.1-4 s)"
+  },
+  "openverse:2a0bfeef-0382-431c-b92b-25f8fb86e43b": {
+   "label": "impact: Boat Violently Beaching onto Shore - WITH reverb.wav (freesound via Openverse)",
+   "reason": "length 29.47 s after trimming (0.1-4 s)"
+  },
+  "openverse:35bd13ce-861c-4ce8-8219-68084bd4faea": {
+   "label": "impact: DSGNStngr_FreeStingers_Cinematis_Vol2_Stinger2 (freesound via Openverse)",
+   "reason": "length 20.28 s after trimming (0.1-4 s)"
+  },
+  "openverse:93fe5625-d4c1-496f-8f34-655344387ed8": {
+   "label": "impact: DSGNStngr_FreeStingers_Cinematis_Vol2_Stinger1 (freesound via Openverse)",
+   "reason": "length 26.37 s after trimming (0.1-4 s)"
+  },
+  "mixkit:1143": {
+   "label": "impact: Cinematic whoosh deep impact (mixkit.co)",
+   "reason": "clipped (flat factor 6.0206)"
+  },
+  "mixkit:788": {
+   "label": "impact: Big cinematic impact (mixkit.co)",
+   "reason": "length 6.02 s after trimming (0.1-4 s)"
+  },
+  "mixkit:2902": {
+   "label": "impact: Movie impact intro presentation (mixkit.co)",
+   "reason": "length 4.94 s after trimming (0.1-4 s)"
+  },
+  "openverse:f7c7cb60-8ff6-4200-b5dc-478e9d1c995e": {
+   "label": "riser: Ambient Riser/Sting (freesound via Openverse)",
+   "reason": "length 54.70 s after trimming (0.1-4 s)"
+  },
+  "openverse:c4427a58-c9c4-447e-a9f5-7a16849df958": {
+   "label": "riser: Firework/Bomb Dropping/Riser (freesound via Openverse)",
+   "reason": "length 82.67 s after trimming (0.1-4 s)"
+  },
+  "openverse:38113ad3-45f0-4a33-ac3c-aef1a97fe519": {
+   "label": "riser: Eguitar riser (freesound via Openverse)",
+   "reason": "length 42.91 s after trimming (0.1-4 s)"
+  },
+  "openverse:c02264e7-8a9e-4a1f-86ba-633068229af8": {
+   "label": "riser: Hype Loud Riser 2 (freesound via Openverse)",
+   "reason": "length 32.19 s after trimming (0.1-4 s)"
+  },
+  "openverse:07d87a3d-9e4f-43cd-acfb-528d9df5e4dd": {
+   "label": "riser: 11oClock Polyrythmic Riser (freesound via Openverse)",
+   "reason": "length 31.29 s after trimming (0.1-4 s)"
+  },
+  "openverse:43b0c9a3-87ee-4181-89cd-5b4eedeeb514": {
+   "label": "riser: Hype Loud Riser 1 (freesound via Openverse)",
+   "reason": "length 32.30 s after trimming (0.1-4 s)"
+  },
+  "openverse:163a3ca9-a042-48ef-8bad-cdf8212dc0f9": {
+   "label": "riser: RiserSynthFX.wav (freesound via Openverse)",
+   "reason": "length 24.64 s after trimming (0.1-4 s)"
+  },
+  "openverse:ede91737-3a30-46fb-b1b2-7f90ad5e5f78": {
+   "label": "riser: Alien Riser.wav (freesound via Openverse)",
+   "reason": "length 29.34 s after trimming (0.1-4 s)"
+  },
+  "openverse:e544ecb0-879b-4709-948f-add3134c36f9": {
+   "label": "riser: Never Ending (freesound via Openverse)",
+   "reason": "length 63.44 s after trimming (0.1-4 s)"
+  },
+  "openverse:f444f81b-7572-49e8-9e99-7207b21ede47": {
+   "label": "riser: Dark Metallic Atmos & Rise.wav (freesound via Openverse)",
+   "reason": "length 37.60 s after trimming (0.1-4 s)"
+  },
+  "openverse:4d60425e-7add-49b5-804d-902fc25ad352": {
+   "label": "riser: Future bass guitar intro (freesound via Openverse)",
+   "reason": "length 49.80 s after trimming (0.1-4 s)"
+  },
+  "openverse:9c0ac1ed-16fe-43d1-b846-f69eb02354a8": {
+   "label": "riser: RisingLocusts.wav (freesound via Openverse)",
+   "reason": "length 33.38 s after trimming (0.1-4 s)"
+  },
+  "openverse:9c3bc18a-08c3-4c25-b806-2f56bb2765c3": {
+   "label": "riser: FX_Noise_Riser_Downlifter.wav (freesound via Openverse)",
+   "reason": "length 85.33 s after trimming (0.1-4 s)"
+  },
+  "openverse:b81f21ec-fb9a-4bc8-86bf-f3460426b885": {
+   "label": "riser: transition sound.wav (freesound via Openverse)",
+   "reason": "length 78.06 s after trimming (0.1-4 s)"
+  },
+  "openverse:75347842-5a90-4898-98a5-fce3e3fc3135": {
+   "label": "riser: 121 Wind sweep down phase yy68o9 (freesound via Openverse)",
+   "reason": "length 47.51 s after trimming (0.1-4 s)"
+  },
+  "mixkit:1144": {
+   "label": "riser: Short space stutter intro riser (mixkit.co)",
+   "reason": "length 6.37 s after trimming (0.1-4 s)"
+  },
+  "mixkit:2719": {
+   "label": "riser: Cinematic riser helicopter engine (mixkit.co)",
+   "reason": "length 13.21 s after trimming (0.1-4 s)"
+  },
+  "mixkit:632": {
+   "label": "riser: Cinematic drama riser (mixkit.co)",
+   "reason": "length 29.79 s after trimming (0.1-4 s)"
+  },
+  "mixkit:645": {
+   "label": "riser: Cinematic synth riser (mixkit.co)",
+   "reason": "length 8.90 s after trimming (0.1-4 s)"
+  },
+  "mixkit:794": {
+   "label": "riser: Tech choir cinematic riser (mixkit.co)",
+   "reason": "length 15.84 s after trimming (0.1-4 s)"
+  },
+  "mixkit:2283": {
+   "label": "riser: Cinematic mysterious riser brass (mixkit.co)",
+   "reason": "length 23.23 s after trimming (0.1-4 s)"
+  },
+  "openverse:5ce31501-d44e-4863-a2bc-dc601f459292": {
+   "label": "sub_drop: Mechanical Sea Monster_1 (freesound via Openverse)",
+   "reason": "length 54.87 s after trimming (0.1-4 s)"
+  },
+  "openverse:bfd4c98c-7d83-42d6-9430-1ae54ddbf99a": {
+   "label": "sub_drop: Distant Thunder and Rain from Half Open Window 2.aif (freesound via Openverse)",
+   "reason": "length 104.00 s after trimming (0.1-4 s)"
+  },
+  "openverse:2268a919-2bad-4d30-8fee-c0968f836123": {
+   "label": "sub_drop: Tech House 808 Bass Loop.wav (freesound via Openverse)",
+   "reason": "length 32.29 s after trimming (0.1-4 s)"
+  },
+  "mixkit:2298": {
+   "label": "sub_drop: Mystwrious bass pulse (mixkit.co)",
+   "reason": "length 16.03 s after trimming (0.1-4 s)"
+  },
+  "mixkit:685": {
+   "label": "sub_drop: Suspense mystery bass (mixkit.co)",
+   "reason": "length 62.67 s after trimming (0.1-4 s)"
+  },
+  "openverse:db4b0cfe-3f7c-46d7-bc7d-7b93af6c72da": {
+   "label": "reverse_swell: bass gitar reversed.wav (freesound via Openverse)",
+   "reason": "length 41.44 s after trimming (0.1-4 s)"
+  },
+  "openverse:3d7eb913-23f3-4b70-82f6-bf25b8e7cb77": {
+   "label": "reverse_swell: Reverse Hi-Hat Cymbal (freesound via Openverse)",
+   "reason": "length 30.05 s after trimming (0.1-4 s)"
+  },
+  "mixkit:1088": {
+   "label": "reverse_swell: Tape rewind cinematic transition (mixkit.co)",
+   "reason": "length 4.13 s after trimming (0.1-4 s)"
+  },
+  "mixkit:784": {
+   "label": "reverse_swell: Reverse cinematic impact trailer (mixkit.co)",
+   "reason": "length 9.87 s after trimming (0.1-4 s)"
+  },
+  "mixkit:1133": {
+   "label": "soft_click: Camera shutter click (mixkit.co)",
+   "reason": "length 0.09 s after trimming (0.1-4 s)"
+  },
+  "openverse:63d3d9db-38e7-4b77-aada-43f7df9fd82d": {
+   "label": "shimmer: Eerie Shimmer (freesound via Openverse)",
+   "reason": "length 43.40 s after trimming (0.1-4 s)"
+  },
+  "openverse:594f71c0-6760-475d-8610-5ce01a4d37a5": {
+   "label": "shimmer: Ice, Glas and Shimmer (freesound via Openverse)",
+   "reason": "length 30.30 s after trimming (0.1-4 s)"
+  },
+  "openverse:a95ed710-78cf-4004-a293-698e3c6d7ce7": {
+   "label": "shimmer: shimmer and stumble.wav (freesound via Openverse)",
+   "reason": "length 47.47 s after trimming (0.1-4 s)"
+  },
+  "openverse:c00c5c52-3975-44d3-844e-8adff569cfc2": {
+   "label": "shimmer: shimmer and stumble xtra.wav (freesound via Openverse)",
+   "reason": "length 57.72 s after trimming (0.1-4 s)"
+  },
+  "openverse:d3ef21b5-373b-45d4-a83b-250ec3b124c8": {
+   "label": "shimmer: MAGShim_Atonal Crystal Chime Transition.Short x20_EM (freesound via Openverse)",
+   "reason": "length 47.40 s after trimming (0.1-4 s)"
+  },
+  "openverse:772b2721-1fda-4ef6-977f-0a5f28d6a529": {
+   "label": "shimmer: Sick Synthetic Shooting Stars (freesound via Openverse)",
+   "reason": "length 50.32 s after trimming (0.1-4 s)"
+  },
+  "openverse:1011cfc9-3c28-4b4d-9799-137122f634dd": {
+   "label": "shimmer: Wine glass rough tones.wav (freesound via Openverse)",
+   "reason": "length 38.25 s after trimming (0.1-4 s)"
+  },
+  "openverse:01cb4a3b-a6b5-422c-babb-eff357611b7d": {
+   "label": "shimmer: Long wine glass mix.wav (freesound via Openverse)",
+   "reason": "length 88.38 s after trimming (0.1-4 s)"
+  },
+  "openverse:429fc3d4-289c-4892-b3b3-3c555d8d2679": {
+   "label": "shimmer: Reverse2-Gtr2.wav (freesound via Openverse)",
+   "reason": "length 67.27 s after trimming (0.1-4 s)"
+  },
+  "openverse:49aecaaa-fad3-4956-a05b-c5e0d9ec1abc": {
+   "label": "shimmer: Some Airy Reverberation Ambience (freesound via Openverse)",
+   "reason": "length 66.16 s after trimming (0.1-4 s)"
+  },
+  "openverse:0a417ee4-6624-4046-97ae-deee8d1bf452": {
+   "label": "shimmer: Fable_Tribute.wav (freesound via Openverse)",
+   "reason": "length 31.94 s after trimming (0.1-4 s)"
+  },
+  "openverse:e1b80eaa-eb88-44ae-9f50-94c17a555b68": {
+   "label": "shimmer: Chime_Song_Mellow_Chill_Short2.wav (freesound via Openverse)",
+   "reason": "length 54.14 s after trimming (0.1-4 s)"
+  },
+  "openverse:9c209b23-64a7-40bb-b005-7401753358ab": {
+   "label": "shimmer: Koshi.wav (freesound via Openverse)",
+   "reason": "length 36.85 s after trimming (0.1-4 s)"
+  },
+  "openverse:a77083fb-a9d8-4c61-9778-8d0b2d30c397": {
+   "label": "shimmer: Metal Windchime (Plain) - A MakeNoise Morphagene Reel (freesound via Openverse)",
+   "reason": "length 105.68 s after trimming (0.1-4 s)"
+  },
+  "openverse:e145fc8d-5502-48c2-9046-4cc8431d5e12": {
+   "label": "tick: Clock ticks close to mic.wav (freesound via Openverse)",
+   "reason": "length 59.85 s after trimming (0.1-4 s)"
+  },
+  "openverse:6decc6c5-97b4-45bf-a21d-2b2fa0c99870": {
+   "label": "tick: Kitchen wall clock ticking (freesound via Openverse)",
+   "reason": "length 36.80 s after trimming (0.1-4 s)"
+  },
+  "openverse:951aa75f-951e-43c8-bf82-fac0d41481c3": {
+   "label": "tick: Clock Tick Hall.aif (freesound via Openverse)",
+   "reason": "length 44.05 s after trimming (0.1-4 s)"
+  },
+  "openverse:79bb1d58-936a-499f-938b-e193cab08c29": {
+   "label": "tick: Old alarm clock ticking (freesound via Openverse)",
+   "reason": "length 30.09 s after trimming (0.1-4 s)"
+  },
+  "openverse:3298ebaa-df5a-40ba-8f5b-428b42bbe566": {
+   "label": "tick: Wall Clock Ticks, Quartz Clock (freesound via Openverse)",
+   "reason": "length 61.08 s after trimming (0.1-4 s)"
+  },
+  "openverse:4622212f-422a-4176-9815-0acda5cefed7": {
+   "label": "tick: Small Clock Ticking (freesound via Openverse)",
+   "reason": "length 66.63 s after trimming (0.1-4 s)"
+  },
+  "openverse:28f20d0b-cde5-4355-8a16-b4da1a5fe4df": {
+   "label": "tick: Clock Ticking (freesound via Openverse)",
+   "reason": "length 91.66 s after trimming (0.1-4 s)"
+  },
+  "openverse:b62f2580-8a54-455e-beba-abe33ac194e7": {
+   "label": "tick: Clock Ticking (freesound via Openverse)",
+   "reason": "length 44.31 s after trimming (0.1-4 s)"
+  },
+  "openverse:0e17acb9-b3f3-4c28-b4af-b9c6f2c83a13": {
+   "label": "tick: Analog clock ticking _CSG.wav (freesound via Openverse)",
+   "reason": "length 29.03 s after trimming (0.1-4 s)"
+  },
+  "openverse:c1bf796a-d028-48f9-a115-a6dc722cfcdf": {
+   "label": "tick: Clock ticking (freesound via Openverse)",
+   "reason": "length 29.19 s after trimming (0.1-4 s)"
+  },
+  "openverse:7b244530-0ed6-4061-91d2-3b8ec1510b86": {
+   "label": "tick: R20-16-Mechanical Clock Tick-Tocks.wav (freesound via Openverse)",
+   "reason": "length 40.54 s after trimming (0.1-4 s)"
+  },
+  "openverse:8ee7658a-e92f-4891-a027-ac3d77458beb": {
+   "label": "tick: 20180130_Mechanical alarm clock ticking (freesound via Openverse)",
+   "reason": "length 41.66 s after trimming (0.1-4 s)"
+  },
+  "openverse:e7b95b1f-8e30-46fe-ad27-245167244952": {
+   "label": "tick: Analog Clock Ticking (freesound via Openverse)",
+   "reason": "length 42.02 s after trimming (0.1-4 s)"
+  },
+  "openverse:476be538-37b2-4d56-ac26-9a7ca46d4759": {
+   "label": "tick: Clock Tick (freesound via Openverse)",
+   "reason": "length 48.79 s after trimming (0.1-4 s)"
+  },
+  "openverse:4da0b46e-a754-48e3-a35d-02784754a2e1": {
+   "label": "tick: 180608 Clock ticks, mechanical manual wall clock 2 different perspectives.flac (freesound via Openverse)",
+   "reason": "length 99.46 s after trimming (0.1-4 s)"
+  },
+  "openverse:bb48c361-95ee-4cc8-96a4-cb3730bbf4f4": {
+   "label": "tick: Minimal UI pack – pops clicks ticks.wav (freesound via Openverse)",
+   "reason": "length 32.31 s after trimming (0.1-4 s)"
+  },
+  "mixkit:1059": {
+   "label": "tick: Tick tock clock close up (mixkit.co)",
+   "reason": "length 11.53 s after trimming (0.1-4 s)"
+  },
+  "mixkit:1045": {
+   "label": "tick: Tick tock clock timer (mixkit.co)",
+   "reason": "length 15.56 s after trimming (0.1-4 s)"
+  },
+  "mixkit:988": {
+   "label": "tick: Alarm clock beep (mixkit.co)",
+   "reason": "length 7.06 s after trimming (0.1-4 s)"
+  },
+  "mixkit:1060": {
+   "label": "tick: Wall clock tick tock (mixkit.co)",
+   "reason": "length 22.56 s after trimming (0.1-4 s)"
+  },
+  "incompetech:USUAN1800001": {
+   "label": "dark-cyber: Desert of Lost Souls (incompetech.com)",
+   "reason": "flat: the energy rises only 3.0 dB (needs 5)"
+  },
+  "incompetech:USUAN1700080": {
+   "label": "dark-cyber: Andreas Theme (incompetech.com)",
+   "reason": "flat: the energy rises only 4.8 dB (needs 5)"
+  },
+  "incompetech:USUAN1700061": {
+   "label": "dark-cyber: Robobozo (incompetech.com)",
+   "reason": "flat: the energy rises only 2.6 dB (needs 5)"
+  },
+  "incompetech:USUAN1700051": {
+   "label": "dark-cyber: Aggressor (incompetech.com)",
+   "reason": "flat: the energy rises only 3.0 dB (needs 5)"
+  },
+  "incompetech:USUAN1700050": {
+   "label": "dark-cyber: Darkling (incompetech.com)",
+   "reason": "flat: the energy rises only 3.9 dB (needs 5)"
+  },
+  "incompetech:USUAN1700049": {
+   "label": "dark-cyber: Death and Axes (incompetech.com)",
+   "reason": "flat: the energy rises only 3.1 dB (needs 5)"
+  },
+  "incompetech:USUAN1900058": {
+   "label": "calm-corporate: Maple Leaf Rag (incompetech.com)",
+   "reason": "flat: the energy rises only 2.9 dB (needs 5)"
+  },
+  "openverse:b4ce703b-574b-4d46-afd7-61635b4ec75b": {
+   "label": "uplifting-electronic: Corruption Hope Light - Drum and Bass Electronic (jamendo via Openverse)",
+   "reason": "length 402 s (60-240 s)"
+  },
+  "openverse:4398ed62-0b00-40d0-8b94-ea4c2c5911f0": {
+   "label": "uplifting-electronic: Silver Tongue - Dance Electronic Trance (jamendo via Openverse)",
+   "reason": "length 543 s (60-240 s)"
+  },
+  "openverse:c4a52300-89a5-4fc0-9d14-5c1430076ea0": {
+   "label": "uplifting-electronic: Summer Breeze - Drum and Bass Electronic (jamendo via Openverse)",
+   "reason": "length 360 s (60-240 s)"
+  },
+  "openverse:a22ce6d2-75cd-47d0-9afb-aae1ad133e59": {
+   "label": "uplifting-electronic: Electron Libre (Feat.Decko M16) (jamendo via Openverse)",
+   "reason": "vocals in its tags"
+  },
+  "openverse:355d32a7-b8a4-4387-9708-60e6c922c270": {
+   "label": "uplifting-electronic: Dark Matter - Dark Electronic Asian (jamendo via Openverse)",
+   "reason": "length 420 s (60-240 s)"
+  },
+  "openverse:36232907-7783-454f-8831-2f35cbf6dcbb": {
+   "label": "uplifting-electronic: Electronic Suite No 43 (jamendo via Openverse)",
+   "reason": "flat: the energy rises only 3.3 dB (needs 5)"
+  },
+  "openverse:d6c9eed2-4101-4170-825b-b5a938877294": {
+   "label": "uplifting-electronic: Paradox - Techno Euro Electronic (jamendo via Openverse)",
+   "reason": "length 487 s (60-240 s)"
+  },
+  "openverse:53d8a248-3b2e-4928-96fa-353edbbb9a74": {
+   "label": "uplifting-electronic: Smooth Transmission - Rnb Electronic (jamendo via Openverse)",
+   "reason": "length 306 s (60-240 s)"
+  },
+  "openverse:2bb488fb-59f2-4a7a-b433-1c7573cddbe4": {
+   "label": "uplifting-electronic: She breathed deeply - Trance Electronic (jamendo via Openverse)",
+   "reason": "length 498 s (60-240 s)"
+  },
+  "openverse:0b32fbf4-8525-4ecc-bafd-bb4733eff99d": {
+   "label": "uplifting-electronic: Jezabelle - Euro Electronic (jamendo via Openverse)",
+   "reason": "length 286 s (60-240 s)"
+  },
+  "openverse:892c6dc1-eeff-4940-8673-432d6ec01b6d": {
+   "label": "uplifting-electronic: Red - Trance Electronic (jamendo via Openverse)",
+   "reason": "length 510 s (60-240 s)"
+  },
+  "openverse:2b18c946-7c67-49c1-87c1-0dfca3bfc8fa": {
+   "label": "uplifting-electronic: Back on the leash - Trance Electronic (jamendo via Openverse)",
+   "reason": "length 353 s (60-240 s)"
+  },
+  "openverse:258cc73a-5f94-4860-9b63-a856c257450c": {
+   "label": "uplifting-electronic: VolexTagamine - Electronics (StepTwo, music2000, ps1) (jamendo via Openverse)",
+   "reason": "flat: the energy rises only 4.8 dB (needs 5)"
+  },
+  "incompetech:USUAN1900057": {
+   "label": "calm-corporate: Frogs Legs Rag",
+   "reason": "theme does not fit the mood (seasonal / novelty / period piece)"
+  },
+  "incompetech:USUAN1900030": {
+   "label": "calm-corporate: Study And Relax (incompetech.com)",
+   "reason": "flat: the energy rises only 3.0 dB (needs 5)"
+  }
+ }
+}

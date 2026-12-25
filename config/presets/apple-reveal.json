@@ -1,0 +1,24 @@
+{
+ "id": "apple-reveal",
+ "label": "Apple reveal",
+ "idea": "Calm, exact, premium: one detail at a time on clean white light.",
+ "family": "PRECISE_MINIMAL",
+ "prompt": {
+  "camera": "slow motorised dolly in, locked horizon",
+  "lens": "100mm macro, shallow depth of field",
+  "light": "soft high-key studio light, large overhead softbox, gentle rim light",
+  "motion": "slow, weightless, deliberate",
+  "grade": "clean high-key, neutral whites, subtle contrast"
+ },
+ "models": {
+  "video": "PREMIUM",
+  "image": "PREMIUM"
+ },
+ "grammar": {
+  "shotSeconds": 2.6,
+  "cuts": "glides and match cuts",
+  "pace": "calm",
+  "aiShots": "hero product mood shots only"
+ },
+ "presenter": false
+}

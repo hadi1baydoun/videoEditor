@@ -1,0 +1,13 @@
+import {z} from 'zod';
+const uuid=z.string().uuid(),hash=z.string().regex(/^[a-f0-9]{64}$/);
+export const QA_ENGINE='local-qa-v2';
+export const qaRequest=z.object({versionId:uuid,planHash:hash}).strict();
+export type CheckStatus='PASS'|'FAIL'|'WARNING'|'BLOCKED'|'NOT_APPLICABLE';
+export interface QaCheck{id:string;category:'INTEGRITY'|'MEDIA'|'AUDIO'|'CAPTIONS'|'LAYOUT'|'FACTS'|'RIGHTS';status:CheckStatus;label:string;detail:string;measured?:Record<string,unknown>;timeUs?:number;endUs?:number;recommendation?:string}
+export interface QaImage{id:string;assetId:string;sha256:string;kind:'OUTPUT'|'SOURCE';timeUs:number;sourceId?:string;sourceTimeUs?:number;outputFrame:number;inspection:'NOT_INSPECTED';privacyPolicyId?:string;maskIds?:string[]}
+export interface QaReport{id:string;projectId:string;versionId:string;planHash:string;previewId:string;previewHash:string;inputHash:string;jobId:string;evidenceClass:'TEST_FIXTURE'|'REAL_OWNER_MEDIA';engine:string;status:'QUEUED'|'RUNNING'|'COMPLETE'|'FAILED';createdAt:string;completedAt:string|null;checks:QaCheck[];images:QaImage[];durationUs:number;sourceHashes:Record<string,string>;error:string|null;reportHash:string|null;machineElapsedMs:number|null;semanticProvider:{status:'UNVERIFIED';detail:string}}
+export const rubricKeys=['storyClarity','uiReadability','factualHonesty','privacy','voicePronunciation','pacing','audioBalance','restrainedMotion','brandConsistency','shortFormCoherence'] as const;
+const rating=z.enum(['ACCEPTABLE','ISSUE','NOT_APPLICABLE']);
+const rubric=z.object({storyClarity:rating,uiReadability:rating,factualHonesty:rating,privacy:rating,voicePronunciation:rating,pacing:rating,audioBalance:rating,restrainedMotion:rating,brandConsistency:rating,shortFormCoherence:rating}).strict();
+export const reviewInput=z.object({requestId:uuid,reportId:uuid,reportHash:hash,previewHash:hash,expectedLatestReviewId:uuid.nullable(),watchedFullPreview:z.literal(true),rubric,observations:z.array(z.object({timeUs:z.number().int().nonnegative(),category:z.enum(['STORY','READABILITY','FACTS','PRIVACY','VOICE','PACING','AUDIO','MOTION','BRAND','COHERENCE']),verdict:z.enum(['ACCEPTABLE','ISSUE','UNREADABLE']),note:z.string().trim().min(1).max(2000),evidenceIds:z.array(uuid).max(30)}).strict()).min(1).max(100),findingDecisions:z.array(z.object({findingId:z.string().min(1).max(100),decision:z.enum(['EXPECTED','ISSUE']),reason:z.string().trim().min(1).max(1200)}).strict()).max(200),action:z.literal('RECORD_EXACT_PREVIEW_REVIEW')}).strict();
+export interface QaReview extends z.infer<typeof reviewInput>{id:string;projectId:string;versionId:string;actorKind:'TEST'|'OWNER';createdAt:string;hash:string;scope:'EXPLICIT_HUMAN_REVIEW_NOT_PROVIDER_VISION';permitsPublishing:false}

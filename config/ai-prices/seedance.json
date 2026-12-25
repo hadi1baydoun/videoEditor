@@ -1,0 +1,78 @@
+{
+  "adapter": "seedance",
+  "currency": "USD",
+  "rows": [
+    {
+      "model": "dreamina-seedance-2-5-260628",
+      "resolution": "480p",
+      "unit": "PER_SECOND",
+      "usd": 0.104,
+      "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106 read 2026-10-16 — $10.7 per million tokens (reported, not confirmed on the official page) — billed per output token; per-second figure estimated at 24 fps (w×h×24/1024 tokens/s), edit in Settings",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "dreamina-seedance-2-5-260628",
+      "resolution": "720p",
+      "unit": "PER_SECOND",
+      "usd": 0.231,
+      "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106 read 2026-10-16 — $10.7 per million tokens (reported) — billed per output token; per-second figure estimated at 24 fps (w×h×24/1024 tokens/s), edit in Settings",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "dreamina-seedance-2-5-260628",
+      "resolution": "1080p",
+      "unit": "PER_SECOND",
+      "usd": 0.52,
+      "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106 read 2026-10-16 — $10.7 per million tokens (reported) — billed per output token; per-second figure estimated at 24 fps (w×h×24/1024 tokens/s), edit in Settings",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "dreamina-seedance-2-0-260128",
+      "resolution": "480p",
+      "unit": "PER_SECOND",
+      "usd": 0.068,
+      "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106 read 2026-10-16 — $7.0 per million tokens (no video input) — billed per output token; per-second figure estimated at 24 fps (w×h×24/1024 tokens/s), edit in Settings",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "dreamina-seedance-2-0-260128",
+      "resolution": "720p",
+      "unit": "PER_SECOND",
+      "usd": 0.151,
+      "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106 read 2026-10-16 — $7.0 per million tokens — billed per output token; per-second figure estimated at 24 fps (w×h×24/1024 tokens/s), edit in Settings",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "dreamina-seedance-2-0-260128",
+      "resolution": "1080p",
+      "unit": "PER_SECOND",
+      "usd": 0.34,
+      "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106 read 2026-10-16 — $7.0 per million tokens — billed per output token; per-second figure estimated at 24 fps (w×h×24/1024 tokens/s), edit in Settings",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "dreamina-seedance-2-0-fast-260128",
+      "resolution": "480p",
+      "unit": "PER_SECOND",
+      "usd": 0.054,
+      "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106 read 2026-10-16 — $5.6 per million tokens — billed per output token; per-second figure estimated at 24 fps (w×h×24/1024 tokens/s), edit in Settings",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "dreamina-seedance-2-0-fast-260128",
+      "resolution": "720p",
+      "unit": "PER_SECOND",
+      "usd": 0.121,
+      "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106 read 2026-10-16 — $5.6 per million tokens — billed per output token; per-second figure estimated at 24 fps (w×h×24/1024 tokens/s), edit in Settings",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "seedance-1-0-pro-fast-251015",
+      "resolution": "*",
+      "unit": "PER_SECOND",
+      "usd": 0.054,
+      "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106 read 2026-10-16 — not listed publicly — estimate from the reported Seedance 1 Pro rate ($2.5 per million tokens, 720p), edit in Settings",
+      "updated": "2026-10-16"
+    }
+  ]
+}

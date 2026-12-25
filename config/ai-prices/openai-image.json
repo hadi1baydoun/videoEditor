@@ -1,0 +1,14 @@
+{"adapter": "openai-image", "currency": "USD", "rows": [
+  {"model": "gpt-image-2-high", "resolution": "1024x1024", "unit": "PER_IMAGE", "usd": 0.211, "source": "https://developers.openai.com/api/docs/guides/image-generation read 2026-10-16", "updated": "2026-10-16"},
+  {"model": "gpt-image-2-high", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.165, "source": "https://developers.openai.com/api/docs/guides/image-generation read 2026-10-16 (1536x1024 / 1024x1536)", "updated": "2026-10-16"},
+  {"model": "gpt-image-2-medium", "resolution": "1024x1024", "unit": "PER_IMAGE", "usd": 0.053, "source": "https://developers.openai.com/api/docs/guides/image-generation read 2026-10-16", "updated": "2026-10-16"},
+  {"model": "gpt-image-2-medium", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.041, "source": "https://developers.openai.com/api/docs/guides/image-generation read 2026-10-16 (1536x1024 / 1024x1536)", "updated": "2026-10-16"},
+  {"model": "gpt-image-2-low", "resolution": "1024x1024", "unit": "PER_IMAGE", "usd": 0.006, "source": "https://developers.openai.com/api/docs/guides/image-generation read 2026-10-16", "updated": "2026-10-16"},
+  {"model": "gpt-image-2-low", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.005, "source": "https://developers.openai.com/api/docs/guides/image-generation read 2026-10-16 (1536x1024 / 1024x1536)", "updated": "2026-10-16"},
+  {"model": "gpt-image-1.5-high", "resolution": "1024x1024", "unit": "PER_IMAGE", "usd": 0.133, "source": "https://developers.openai.com/api/docs/guides/image-generation read 2026-10-16", "updated": "2026-10-16"},
+  {"model": "gpt-image-1.5-high", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.2, "source": "https://developers.openai.com/api/docs/guides/image-generation read 2026-10-16 (1536x1024 / 1024x1536)", "updated": "2026-10-16"},
+  {"model": "gpt-image-1-mini-medium", "resolution": "1024x1024", "unit": "PER_IMAGE", "usd": 0.011, "source": "https://developers.openai.com/api/docs/guides/image-generation read 2026-10-16", "updated": "2026-10-16"},
+  {"model": "gpt-image-1-mini-medium", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.015, "source": "https://developers.openai.com/api/docs/guides/image-generation read 2026-10-16 (1536x1024 / 1024x1536)", "updated": "2026-10-16"},
+  {"model": "gpt-image-1-mini-low", "resolution": "1024x1024", "unit": "PER_IMAGE", "usd": 0.005, "source": "https://developers.openai.com/api/docs/guides/image-generation read 2026-10-16", "updated": "2026-10-16"},
+  {"model": "gpt-image-1-mini-low", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.006, "source": "https://developers.openai.com/api/docs/guides/image-generation read 2026-10-16 (1536x1024 / 1024x1536)", "updated": "2026-10-16"}
+]}

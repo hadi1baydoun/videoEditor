@@ -1,0 +1,24 @@
+{
+ "id": "cinematic-product",
+ "label": "Cinematic product",
+ "idea": "A film-like product hero: depth, glass, light sweeping across surfaces.",
+ "family": "SMOOTH_3D",
+ "prompt": {
+  "camera": "slow orbit around the subject, crane rise",
+  "lens": "35mm anamorphic look, gentle flares",
+  "light": "golden hour key light with soft fill, reflections sweeping",
+  "motion": "continuous floating camera",
+  "grade": "warm cinematic, soft filmic contrast"
+ },
+ "models": {
+  "video": "PREMIUM",
+  "image": "PREMIUM"
+ },
+ "grammar": {
+  "shotSeconds": 2.8,
+  "cuts": "continuous glides, light-sweep transitions",
+  "pace": "calm",
+  "aiShots": "hero mood shot, environments"
+ },
+ "presenter": false
+}

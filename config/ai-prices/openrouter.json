@@ -1,0 +1,2 @@
+{"adapter": "openrouter", "currency": "USD", "rows": [
+ {"model": "voices", "resolution": "*", "unit": "PER_1K_CHARS", "usd": 0.015, "source": "OpenRouter speech models vary by model — estimate, edit in Settings (https://openrouter.ai/models) read 2026-10-16", "updated": "2026-10-16"}]}

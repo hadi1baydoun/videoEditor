@@ -1,0 +1,6 @@
+{"adapter": "seedream", "currency": "USD", "rows": [
+  {"model": "dola-seedream-5-0-pro-260628", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.09, "source": "https://docs.byteplus.com/en/docs/ModelArk/model-pricing read 2026-10-16 — single image above 2.61 MP (2K) $0.09; 1.5K or lower $0.045", "updated": "2026-10-16"},
+  {"model": "seedream-4-5-251128", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.04, "source": "https://docs.byteplus.com/en/docs/ModelArk/model-pricing read 2026-10-16", "updated": "2026-10-16"},
+  {"model": "seedream-5-0-260128", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.035, "source": "https://docs.byteplus.com/en/docs/ModelArk/model-pricing read 2026-10-16 (listed as seedream-5-0-lite-260128)", "updated": "2026-10-16"},
+  {"model": "seedream-4-0-250828", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.03, "source": "https://docs.byteplus.com/en/docs/ModelArk/model-pricing read 2026-10-16", "updated": "2026-10-16"}
+]}

@@ -1,0 +1,70 @@
+{
+  "adapter": "veo",
+  "currency": "USD",
+  "rows": [
+    {
+      "model": "veo-3.1-generate-preview",
+      "resolution": "720p",
+      "unit": "PER_SECOND",
+      "usd": 0.4,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing read 2026-10-16 — with audio",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "veo-3.1-generate-preview",
+      "resolution": "1080p",
+      "unit": "PER_SECOND",
+      "usd": 0.4,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing read 2026-10-16 — with audio",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "veo-3.1-generate-preview",
+      "resolution": "4k",
+      "unit": "PER_SECOND",
+      "usd": 0.6,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing read 2026-10-16 — with audio",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "veo-3.1-fast-generate-preview",
+      "resolution": "720p",
+      "unit": "PER_SECOND",
+      "usd": 0.1,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing read 2026-10-16",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "veo-3.1-fast-generate-preview",
+      "resolution": "1080p",
+      "unit": "PER_SECOND",
+      "usd": 0.12,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing read 2026-10-16",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "veo-3.1-fast-generate-preview",
+      "resolution": "4k",
+      "unit": "PER_SECOND",
+      "usd": 0.3,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing read 2026-10-16",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "veo-3.1-lite-generate-preview",
+      "resolution": "720p",
+      "unit": "PER_SECOND",
+      "usd": 0.05,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing read 2026-10-16",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "veo-3.1-lite-generate-preview",
+      "resolution": "1080p",
+      "unit": "PER_SECOND",
+      "usd": 0.08,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing read 2026-10-16",
+      "updated": "2026-10-16"
+    }
+  ]
+}

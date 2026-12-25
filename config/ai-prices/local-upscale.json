@@ -1,0 +1,3 @@
+{"adapter": "local-upscale", "currency": "USD", "rows": [
+ {"model": "realesrgan", "resolution": "*", "unit": "FREE", "usd": 0, "source": "Runs on this PC — no charge", "updated": "2026-10-16"},
+ {"model": "lanczos", "resolution": "*", "unit": "FREE", "usd": 0, "source": "Runs on this PC — no charge", "updated": "2026-10-16"}]}

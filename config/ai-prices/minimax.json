@@ -1,0 +1,94 @@
+{
+  "adapter": "minimax",
+  "currency": "USD",
+  "rows": [
+    {
+      "model": "MiniMax-Hailuo-2.3",
+      "resolution": "768P",
+      "unit": "PER_SECOND",
+      "usd": 0.0467,
+      "source": "https://platform.minimax.io/docs/pricing/overview read 2026-10-16 — $0.28 per 6 s video",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "MiniMax-Hailuo-2.3",
+      "resolution": "1080P",
+      "unit": "PER_SECOND",
+      "usd": 0.0817,
+      "source": "https://platform.minimax.io/docs/pricing/overview read 2026-10-16 — $0.49 per 6 s video",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "MiniMax-Hailuo-2.3-Fast",
+      "resolution": "768P",
+      "unit": "PER_SECOND",
+      "usd": 0.0317,
+      "source": "https://platform.minimax.io/docs/pricing/overview read 2026-10-16 — $0.19 per 6 s video",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "MiniMax-Hailuo-2.3-Fast",
+      "resolution": "1080P",
+      "unit": "PER_SECOND",
+      "usd": 0.055,
+      "source": "https://platform.minimax.io/docs/pricing/overview read 2026-10-16 — $0.33 per 6 s video",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "MiniMax-Hailuo-02",
+      "resolution": "512P",
+      "unit": "PER_SECOND",
+      "usd": 0.0167,
+      "source": "https://platform.minimax.io/docs/pricing/overview read 2026-10-16 — $0.10 per 6 s video",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "MiniMax-Hailuo-02",
+      "resolution": "768P",
+      "unit": "PER_SECOND",
+      "usd": 0.0467,
+      "source": "https://platform.minimax.io/docs/pricing/overview read 2026-10-16 — $0.28 per 6 s video",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "MiniMax-Hailuo-02",
+      "resolution": "1080P",
+      "unit": "PER_SECOND",
+      "usd": 0.0817,
+      "source": "https://platform.minimax.io/docs/pricing/overview read 2026-10-16 — $0.49 per 6 s video",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "MiniMax-H3",
+      "resolution": "768P",
+      "unit": "PER_SECOND",
+      "usd": 0.08,
+      "source": "https://platform.minimax.io/docs/pricing/overview read 2026-10-16",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "MiniMax-H3",
+      "resolution": "2K",
+      "unit": "PER_SECOND",
+      "usd": 0.13,
+      "source": "https://platform.minimax.io/docs/pricing/overview read 2026-10-16",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "MiniMax-H3-Max",
+      "resolution": "480P",
+      "unit": "PER_SECOND",
+      "usd": 0.05,
+      "source": "https://platform.minimax.io/docs/pricing/overview read 2026-10-16",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "MiniMax-H3-Max",
+      "resolution": "768P",
+      "unit": "PER_SECOND",
+      "usd": 0.08,
+      "source": "https://platform.minimax.io/docs/pricing/overview read 2026-10-16",
+      "updated": "2026-10-16"
+    }
+  ]
+}

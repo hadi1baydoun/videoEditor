@@ -1,0 +1,4 @@
+{"adapter": "heygen", "currency": "USD", "rows": [
+  {"model": "avatar-iv", "resolution": "*", "unit": "PER_SECOND", "usd": 0.05, "source": "https://www.heygen.com/blog/ai-video-generator-pricing read 2026-10-16 (HeyGen's own blog; platform.heygen.com/pricing needs sign-in) — API wallet rate", "updated": "2026-10-16"},
+  {"model": "avatar-iii", "resolution": "*", "unit": "PER_SECOND", "usd": 0.0167, "source": "https://www.heygen.com/blog/ai-video-generator-pricing read 2026-10-16 (HeyGen's own blog; platform.heygen.com/pricing needs sign-in) — API wallet rate", "updated": "2026-10-16"}
+]}

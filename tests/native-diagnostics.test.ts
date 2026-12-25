@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {offlineNativeDiagnostic} from '../packages/providers/authority.js';
+test('offline CLI parse failures cannot masquerade as Windows sandbox denial',()=>{assert.equal(offlineNativeDiagnostic({exitCode:2,stdout:'',stderr:"error: unexpected argument '--sandbox' found\nUsage: codex sandbox"}),'CLI_ARG_UNSUPPORTED');assert.equal(offlineNativeDiagnostic({exitCode:1,stdout:'',stderr:'CreateProcessWithLogonW failed: 267'}),'WINDOWS_SANDBOX_ERROR_267');assert.equal(offlineNativeDiagnostic({exitCode:1,stdout:'',stderr:'unknown feature requested'}),'CLI_CONTROL_UNSUPPORTED');assert.equal(offlineNativeDiagnostic({exitCode:1,stdout:'',stderr:'unrelated failure'}),null);assert.equal(offlineNativeDiagnostic({exitCode:0,stdout:'{"executed":true}',stderr:''}),null);});
+test('Windows minimum-root requirement is distinct from process-start error267',()=>{assert.equal(offlineNativeDiagnostic({exitCode:1,stdout:'',stderr:'windows sandbox failed: elevated Windows sandbox requires effective `:root` read access'}),'WINDOWS_MINIMUM_ROOT_READ_REQUIRED');});

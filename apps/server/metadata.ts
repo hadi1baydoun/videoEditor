@@ -1,0 +1,7 @@
+import type {FastifyInstance} from 'fastify';
+import {z} from 'zod';
+import type {Store} from '../../packages/core/store.js';
+import {AppError} from '../../packages/core/contracts.js';
+import {MetadataStore} from '../../packages/delivery/metadata.js';
+const params=z.object({id:z.string().uuid(),versionId:z.string().uuid()});
+export function registerMetadata(app:FastifyInstance,store:Store,changed:()=>void){const metadata=new MetadataStore(store);app.get<{Params:{id:string;versionId:string}}>('/api/projects/:id/versions/:versionId/metadata',async req=>{const value=params.parse(req.params);return metadata.state(value.id,value.versionId);});app.post<{Params:{id:string;versionId:string}}>('/api/projects/:id/versions/:versionId/metadata',async req=>{const value=params.parse(req.params),body=z.object({versionId:z.literal(value.versionId)}).passthrough().parse(req.body),result=metadata.save(value.id,body);changed();return result;});app.post<{Params:{id:string;versionId:string}}>('/api/projects/:id/versions/:versionId/metadata/review',async req=>{const value=params.parse(req.params),body=z.object({metadataId:z.string().uuid()}).passthrough().parse(req.body);if(!metadata.drafts(value.id,value.versionId).some(draft=>draft.id===body.metadataId))throw new AppError('METADATA_VERSION_MISMATCH','Metadata does not belong to this selected version.',409);const result=await metadata.review(value.id,body);changed();return result;});}

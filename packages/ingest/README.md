@@ -1,0 +1,20 @@
+# Measured local proxy normalization
+
+`normalizeProxy()` accepts only a hash-verified original inside the managed assets directory. It returns regenerable output files; the core import worker owns immutable commits, retained-asset journaling and cleanup via `cleanupNormalization()`.
+
+The V2 native H.264/AAC derivative uses 30 fps, square pixels, CRF 17 and the complete source display resolution after SAR and rotation. `NORMALIZATION_PROFILE` is `H264_AAC_30_FULL_DISPLAY_CRF17_V2`. Each display edge rounds up to the next even integer; no 1080p cap or silent size reduction remains. Inputs beyond 8192 pixels per edge or 33,554,432 pixels are rejected. This is an 8-bit 4:2:0 SDR encode, not lossless or a guarantee of color fidelity. V1 derivatives must be rebuilt from immutable originals before final delivery; upscaling an old proxy cannot recover lost detail.
+
+FFmpeg records **actual decoded input frame IDs and timestamps** for every frame sent to its encoder using `-stats_enc_pre`. Both originals and derivatives are fully decoded by ffprobe. Every provenance record must match both inventories and the actual output frame clock. Missing native provenance, backward/duplicate original PTS, unknown final duration, unsupported stream selection or incomplete output mapping blocks import. VFR and nonzero/negative source timestamps are never replaced with `frame / average fps` guesses. Source time zero is the first decoded source presentation, not container duration/start metadata.
+
+`frame-map.ndjson` preserves original PTS/timebase, decoded frame identity, source display interval, proxy frame/PTS and temporal offset. Repeated and dropped frames are counted. Mapping is discrete; it does not assert continuous-time interpolation or event-perfect synchronization. Absolute source timestamps are retained. Original byte hashes are checked before and after normalization.
+
+Source geometry remains coded pixels. A physically rotated playback proxy includes an explicit coded-source-normalized to display-proxy-normalized affine matrix. Call `transformRegion()` for playback overlays; do not apply coded source privacy rectangles directly to a rotated proxy. Orthogonal rotations are supported; mirrored/skewed display matrices and HDR requiring tone mapping block until their separate transformation policy is implemented. Missing color tags and square-pixel assumptions are recorded, never advertised as color validation. Original evidence extraction retains its coded-pixel convention.
+
+Audio resampling preserves its timestamp offset against the first video frame, pads/trims the initial audio timeline explicitly and never changes speech speed. The manifest records measured stream metadata and keeps listening review pending. A silent source stays silent.
+
+Native processes use fixed argument arrays, two encoding threads, a 30-minute per-operation deadline, no shell/network decoding, minimal environment, bounded outputs and child-only cancellation. Full display encoding has a duration/pixel-aware disk preflight and an output byte ceiling below the available free space; truncated encodes fail duration/frame verification. The preflight is a resource estimate, not a compressed-size guarantee. A generated attempt directory is the only recursive cleanup target. The caller should persist `onDirectory` immediately, commit the derivative/map/manifest under an attempt ledger, then clean up in `finally`; interrupted attempts can be cleaned by exact folder ID.
+
+Fixtures in `tests/ingest.test.ts` cover an actual 4K V2 encode, size/pixel rejection, VFR/nonzero timestamps, native per-frame mapping, orientation/audio offsets and failure contracts.
+
+Primary references checked 2026-09-26: [FFmpeg frame-statistics options](https://ffmpeg.org/ffmpeg.html#Advanced-options), [native FPS mapping/fsync example](https://ffmpeg.org/ffmpeg-filters.html#fsync), [ffprobe frame inventory](https://ffmpeg.org/ffprobe.html#Main-options), [native display rotation implementation](https://ffmpeg.org/doxygen/trunk/ffmpeg__filter_8c_source.html).
+

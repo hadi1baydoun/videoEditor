@@ -1,0 +1,8 @@
+{"adapter": "bfl", "currency": "USD", "rows": [
+  {"model": "flux-2-max", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.07, "source": "https://bfl.ai/pricing read 2026-10-16 — first megapixel $0.07, each further megapixel $0.03 (about 1 MP per image here)", "updated": "2026-10-16"},
+  {"model": "flux-2-pro", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.03, "source": "https://bfl.ai/pricing read 2026-10-16 — first megapixel $0.03, each further megapixel $0.015 (about 1 MP per image here)", "updated": "2026-10-16"},
+  {"model": "flux-2-klein-4b", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.014, "source": "https://bfl.ai/pricing read 2026-10-16 — first megapixel $0.014, each further megapixel $0.001", "updated": "2026-10-16"},
+  {"model": "flux-pro-1.1-ultra", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.06, "source": "Not shown on https://bfl.ai/pricing (read 2026-10-16, legacy model) — earlier published BFL list price; please check", "updated": "2026-10-16"},
+  {"model": "flux-pro-1.1", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.04, "source": "Not shown on https://bfl.ai/pricing (read 2026-10-16, legacy model) — earlier published BFL list price; please check", "updated": "2026-10-16"},
+  {"model": "flux-kontext-pro", "resolution": "*", "unit": "PER_IMAGE", "usd": 0.04, "source": "Not shown on https://bfl.ai/pricing (read 2026-10-16, legacy model) — earlier published BFL list price; please check", "updated": "2026-10-16"}
+]}

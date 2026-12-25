@@ -1,0 +1,24 @@
+{
+ "id": "app-store-preview",
+ "label": "App Store preview",
+ "idea": "Clear, honest, step by step: the app's screens doing the work.",
+ "family": "DOCUMENTARY_PROOF",
+ "prompt": {
+  "camera": "steady screen-level framing, gentle push",
+  "lens": "50mm natural",
+  "light": "bright even daylight",
+  "motion": "smooth, readable",
+  "grade": "natural true colour"
+ },
+ "models": {
+  "video": "BASIC",
+  "image": "BASIC"
+ },
+ "grammar": {
+  "shotSeconds": 2.4,
+  "cuts": "clean cuts, no flashes",
+  "pace": "steady",
+  "aiShots": "few or none \u2014 screens first"
+ },
+ "presenter": false
+}

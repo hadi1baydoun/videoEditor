@@ -1,0 +1,24 @@
+{
+ "id": "documentary-proof",
+ "label": "Documentary proof",
+ "idea": "Honest and grounded: real places and people at work, magnified details.",
+ "family": "DOCUMENTARY_PROOF",
+ "prompt": {
+  "camera": "handheld follow, observational",
+  "lens": "35mm natural perspective",
+  "light": "natural window light, practical lights",
+  "motion": "natural, human",
+  "grade": "natural, slightly warm, gentle contrast"
+ },
+ "models": {
+  "video": "GOOD",
+  "image": "GOOD"
+ },
+ "grammar": {
+  "shotSeconds": 2.6,
+  "cuts": "plain cuts",
+  "pace": "steady",
+  "aiShots": "real-world scenes: workplaces, hands, streets"
+ },
+ "presenter": false
+}

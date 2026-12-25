@@ -1,0 +1,38 @@
+{
+  "adapter": "replicate",
+  "currency": "USD",
+  "rows": [
+    {
+      "model": "kling-v2.5-turbo-pro",
+      "resolution": "*",
+      "unit": "PER_SECOND",
+      "usd": 0.07,
+      "source": "https://replicate.com/pricing read 2026-10-16 — not listed on the Replicate pricing page — estimate from the model maker’s own price, edit in Settings",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "veo-3.1-fast",
+      "resolution": "*",
+      "unit": "PER_SECOND",
+      "usd": 0.12,
+      "source": "https://replicate.com/pricing read 2026-10-16 — not listed on the Replicate pricing page — estimate from the model maker’s own price, edit in Settings",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "hailuo-02",
+      "resolution": "*",
+      "unit": "PER_SECOND",
+      "usd": 0.0467,
+      "source": "https://replicate.com/pricing read 2026-10-16 — not listed on the Replicate pricing page — estimate from the model maker’s own price, edit in Settings",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "flux-schnell",
+      "resolution": "*",
+      "unit": "PER_IMAGE",
+      "usd": 0.003,
+      "source": "https://replicate.com/pricing read 2026-10-16 — $3.00 per 1,000 images",
+      "updated": "2026-10-16"
+    }
+  ]
+}

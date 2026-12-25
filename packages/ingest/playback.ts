@@ -1,0 +1,14 @@
+import {createHash} from 'node:crypto';
+import {createReadStream} from 'node:fs';
+import {lstat,realpath,stat} from 'node:fs/promises';
+import {isAbsolute,relative,sep} from 'node:path';
+import {readLines} from './lines.js';
+import {IngestError,MAX_FRAMES,type Orientation} from './model.js';
+import type {NormalizationManifest} from './normalize.js';
+
+import type {PlaybackMap,PlaybackRun} from './lookup.js';
+/** Trusted backend loader. Pass a committed map asset and its immutable normalization manifest. */
+export async function loadPlaybackMap(managedRoot:string,path:string,expectedSha256:string,manifest:NormalizationManifest):Promise<PlaybackMap>{
+ const root=await realpath(managedRoot),resolved=await realpath(path),rel=relative(root,resolved);if(rel===''||rel==='..'||rel.startsWith(`..${sep}`)||isAbsolute(rel)||resolved!==path||(await lstat(path)).isSymbolicLink())throw new IngestError('UNSAFE_SOURCE_PATH','Playback map must be an exact managed file.');if(expectedSha256!==manifest.mapping.sha256||(await stat(path)).size>768*1024*1024)throw new IngestError('MAPPING_CHANGED','Playback map identity or size is invalid.');const hash=createHash('sha256');for await(const bytes of createReadStream(path))hash.update(bytes);if(hash.digest('hex')!==expectedSha256)throw new IngestError('MAPPING_CHANGED','Playback mapping bytes changed.');
+ const runs:PlaybackRun[]=[];let count=0,lastSource=-1;for await(const line of readLines(path)){const record=JSON.parse(line);if(record.proxyFrame!==count||record.relation!=='DECODED_SOURCE_FRAME'||![record.sourceFrame,record.sourceTimeUs,record.sourceEndUs].every(Number.isSafeInteger)||record.sourceFrame<lastSource||record.sourceTimeUs<0||record.sourceEndUs<=record.sourceTimeUs||record.sourceEndUs>manifest.source.durationUs||count>=MAX_FRAMES)throw new IngestError('MAPPING_CHANGED','Stored mapping records violate their native frame contract.');const last=runs.at(-1);if(last&&record.sourceFrame===last[4]){if(last[0]!==record.sourceTimeUs||last[1]!==record.sourceEndUs)throw new IngestError('MAPPING_CHANGED','Repeated frames disagree about their source interval.');last[3]=count+1;}else{if(last&&record.sourceTimeUs<last[1])throw new IngestError('MAPPING_CHANGED','Retained source intervals overlap or move backward.');runs.push([record.sourceTimeUs,record.sourceEndUs,count,count+1,record.sourceFrame]);}lastSource=record.sourceFrame;count++;}if(count!==manifest.mapping.count||count!==manifest.proxy.frameCount)throw new IngestError('MAPPING_CHANGED','Stored mapping is incomplete.');return {schemaVersion:'1.0',sourceSha256:manifest.source.sha256,proxySha256:manifest.proxy.sha256,sourceDurationUs:manifest.source.durationUs,proxyFrameCount:manifest.proxy.frameCount,fps:30,orientation:manifest.source.stream.orientation,sourceSampleAspectRatio:manifest.source.stream.sampleAspectRatio,runs};
+}

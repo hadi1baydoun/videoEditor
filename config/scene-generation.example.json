@@ -1,0 +1,12 @@
+{
+  "provider": "replicate",
+  "model": "bytedance/seedance-1-pro",
+  "version": "REPLACE_WITH_PINNED_64_CHARACTER_MODEL_VERSION_HASH",
+  "imageInput": "first_frame_image",
+  "promptInput": "prompt",
+  "lastFrameInput": null,
+  "durationInput": "duration",
+  "maxChargeMicrousd": 1000000,
+  "rightsConfirmed": true,
+  "input": {"resolution": "1080p"}
+}

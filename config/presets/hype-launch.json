@@ -1,0 +1,24 @@
+{
+ "id": "hype-launch",
+ "label": "Hype launch",
+ "idea": "Fast, loud, fun: bursts, punch-ins and flashes on every hit.",
+ "family": "HIGH_ENERGY_HYPE",
+ "prompt": {
+  "camera": "fast push-in, whip pan, handheld energy",
+  "lens": "24mm wide, close to the subject",
+  "light": "saturated neon accents, hard key light, strobe flashes",
+  "motion": "fast, punchy, on the beat",
+  "grade": "vivid high contrast, saturated colours"
+ },
+ "models": {
+  "video": "GOOD",
+  "image": "GOOD"
+ },
+ "grammar": {
+  "shotSeconds": 1.4,
+  "cuts": "hard cuts on the beat, flashes",
+  "pace": "fast",
+  "aiShots": "crowd energy, abstract light bursts"
+ },
+ "presenter": false
+}

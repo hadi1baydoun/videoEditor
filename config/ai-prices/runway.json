@@ -1,0 +1,38 @@
+{
+  "adapter": "runway",
+  "currency": "USD",
+  "rows": [
+    {
+      "model": "gen4.5",
+      "resolution": "*",
+      "unit": "PER_SECOND",
+      "usd": 0.12,
+      "source": "https://docs.dev.runwayml.com/guides/pricing/ read 2026-10-16 — 12 credits/s at $0.01",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "gen4_turbo",
+      "resolution": "*",
+      "unit": "PER_SECOND",
+      "usd": 0.05,
+      "source": "https://docs.dev.runwayml.com/guides/pricing/ read 2026-10-16 — 5 credits/s",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "veo3.1",
+      "resolution": "*",
+      "unit": "PER_SECOND",
+      "usd": 0.2,
+      "source": "https://docs.dev.runwayml.com/guides/pricing/ read 2026-10-16 — 20 credits/s without audio",
+      "updated": "2026-10-16"
+    },
+    {
+      "model": "veo3.1_fast",
+      "resolution": "*",
+      "unit": "PER_SECOND",
+      "usd": 0.1,
+      "source": "https://docs.dev.runwayml.com/guides/pricing/ read 2026-10-16 — 10 credits/s without audio",
+      "updated": "2026-10-16"
+    }
+  ]
+}

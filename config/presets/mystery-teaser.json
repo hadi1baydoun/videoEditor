@@ -1,0 +1,24 @@
+{
+ "id": "mystery-teaser",
+ "label": "Mystery teaser",
+ "idea": "Fragments first \u2014 half-seen details and a question \u2014 then the reveal.",
+ "family": "MYSTERY_REVEAL",
+ "prompt": {
+  "camera": "slow creeping track, rack focus reveals",
+  "lens": "85mm, very shallow focus",
+  "light": "low-key, single hard side light, haze and volumetric beams",
+  "motion": "slow, suspenseful",
+  "grade": "dark teal shadows, warm highlights, deep blacks"
+ },
+ "models": {
+  "video": "PREMIUM",
+  "image": "GOOD"
+ },
+ "grammar": {
+  "shotSeconds": 2.2,
+  "cuts": "slow fades into hard reveal cut",
+  "pace": "building",
+  "aiShots": "atmosphere, silhouettes, light beams"
+ },
+ "presenter": false
+}
